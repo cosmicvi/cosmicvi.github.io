@@ -18,4 +18,4 @@ LinkedIn: https://www.linkedin.com/in/harshmishrahm01
 
 - [Elemento](https://harsh-mishra.me/work/elemento/): Cross-platform career exploration and local-edge verification concept combining desktop and mobile workflows. The case study documents interface and architecture decisions, including privacy boundaries and on-device validation.
 - [My Waste Matters](https://harsh-mishra.me/work/mywastematter/): Product design work on operational service flows for consumer, vendor, and city administration roles. The case study describes admin workflows, design foundations, and a documented consumer app audit.
-- [Galaxy Tools Hub](https://harsh-mishra.me/work/galaxy-tools-hub/): Portfolio case study page with the currently published project context and available interface evidence.
+- [Galaxy Tools Hub](https://harsh-mishra.me/work/galaxy-tools-hub/): Industrial test-instrument procurement storefront, manual UTR payment verification checkout, and side-by-side admin reconciliation console designed solo on contract. Includes focused flow crops and an interactive validation prototype.
