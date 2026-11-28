@@ -1,0 +1,21 @@
+# Harsh Mishra
+
+> Harsh Mishra is a product designer and engineer based in Gurugram, Haryana, India. He is pursuing a B.Tech in Computer Science & Design at World College of Technology & Management, expected in 2028.
+
+Portfolio: https://harsh-mishra.me/
+Work and case studies: https://harsh-mishra.me/work/
+About and design approach: https://harsh-mishra.me/about/
+Profile and resume: https://harsh-mishra.me/profile/
+GitHub: https://github.com/cosmicvi
+LinkedIn: https://www.linkedin.com/in/harshmishrahm01
+
+## Areas of work
+
+- Product design, UI/UX design, interaction design, information architecture, user flows, and accessibility review.
+- Svelte and React with TypeScript, Flutter, Tauri and Rust, Django, Tailwind CSS, Docker, Linux, Blender, and Unity.
+
+## Selected case studies
+
+- [Elemento](https://harsh-mishra.me/work/elemento/): Cross-platform career exploration and local-edge verification concept combining desktop and mobile workflows. The case study documents interface and architecture decisions, including privacy boundaries and on-device validation.
+- [My Waste Matters](https://harsh-mishra.me/work/mywastematter/): Product design work on operational service flows for consumer, vendor, and city administration roles. The case study describes admin workflows, design foundations, and a documented consumer app audit.
+- [Galaxy Tools Hub](https://harsh-mishra.me/work/galaxy-tools-hub/): Portfolio case study page with the currently published project context and available interface evidence.
