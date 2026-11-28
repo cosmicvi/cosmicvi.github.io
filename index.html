@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var storedScheme = localStorage.getItem("color-scheme");
+        var metaScheme = document.querySelector('meta[name="color-scheme"]');
+        if (metaScheme) {
+          metaScheme.content =
+            storedScheme === "light" || storedScheme === "dark"
+              ? storedScheme
+              : "light dark";
+        }
+      } catch {}
+    </script>
+    <title>Harsh Mishra — Product Designer &amp; Engineer</title>
+    <meta
+      name="description"
+      content="Harsh Mishra — Product Designer & Engineer. Proof-of-work portfolio documenting interfaces, systems, design decisions, and cross-platform software."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var redirectPath = params.get("p");
+        if (
+          redirectPath &&
+          redirectPath.startsWith("/") &&
+          !redirectPath.startsWith("//")
+        ) {
+          window.history.replaceState(null, "", redirectPath);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CDxfOjBA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BcaNb3Sc.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="18" fill="#171717" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="16.5" stroke="#41A1CF" stroke-opacity="0.55" stroke-width="2" />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    fill="#F9FAF7"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="600"
+    font-size="25"
+    letter-spacing="-1"
+  >
+    HM
+  </text>
+</svg>
