@@ -4,21 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="noindex" />
     <title>Page Not Found — Harsh Mishra</title>
-    <script>
-      (function () {
-        var path = window.location.pathname + window.location.search + window.location.hash;
-        if (
-          path &&
-          path !== "/404.html" &&
-          path.startsWith("/") &&
-          !path.startsWith("//") &&
-          !path.startsWith("/?p=")
-        ) {
-          window.location.replace("/?p=" + encodeURIComponent(path));
-        }
-      })();
-    </script>
     <style>
       :root {
         color-scheme: light dark;
@@ -47,7 +34,7 @@
     <main>
       <h1>Route not found</h1>
       <p>Return to Harsh Mishra's portfolio index to browse case studies and profile details.</p>
-      <p><a href="/">Go to portfolio home</a></p>
+      <p><a href="/">Home</a> · <a href="/work/">Work</a> · <a href="/profile/">Profile</a></p>
     </main>
   </body>
 </html>
